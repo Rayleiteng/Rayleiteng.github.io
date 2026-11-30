@@ -25,12 +25,12 @@
 
 1. Liu, Y., Zheng, Y., Ye, W., **Lei, T.**, Tang, H., & Mou, Z. (2026).
    *An efficient lightweight Spike Neuron Network applied to Post-stroke Dysarthria speech recognition.*
-   **Speech Communication**, 181, 103399. **Accepted.**
+   **Speech Communication**, 181, 103399.
    [https://doi.org/10.1016/j.specom.2026.103399](https://doi.org/10.1016/j.specom.2026.103399)
 
-2. Li, J., Liang, Y., Ye, W., **Lei, T.**, Wang, P., Zhang, G., & Liu, Y. (2026).
+2. Li, J., Liang, Y., Ye, W., Wang, P., **Lei, T.**, Zhang, G., & Liu, Y. (2026).
    *Dual-branch AIGC image detection leveraging integrated semantic and frequency-domain features.*
-   **Computer Vision and Image Understanding**, 271, 104893. **Accepted.**
+   **Computer Vision and Image Understanding**, 271, 104893.
    [https://doi.org/10.1016/j.cviu.2026.104893](https://doi.org/10.1016/j.cviu.2026.104893)
 
 ---
